@@ -1,0 +1,22 @@
+export type Category = 'Books' | 'Electronics' | 'Lab Equipment';
+
+export interface Profile {
+  id: string;
+  full_name: string;
+  roll_number: string;
+  created_at?: string;
+}
+
+export interface Listing {
+  id: string;
+  seller_id: string;
+  title: string;
+  description: string;
+  price: number;
+  category: Category;
+  image_url: string | null;
+  created_at: string;
+  // Optional populated fields for UI display
+  seller_name?: string;
+  seller_roll?: string;
+}
